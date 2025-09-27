@@ -1,0 +1,28 @@
+{
+  "name": "zai-openai-api",
+  "version": "1.0.0",
+  "description": "ZAI to OpenAI API proxy server",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "jest"
+  },
+  "keywords": ["openai", "proxy", "zai", "api"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1"
+  },
+  "optionalDependencies": {
+    "https-proxy-agent": "^7.0.2",
+    "http-proxy-agent": "^7.0.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "jest": "^29.7.0",
+    "supertest": "^6.3.3"
+  }
+}
